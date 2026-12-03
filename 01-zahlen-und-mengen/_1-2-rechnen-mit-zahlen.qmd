@@ -1560,3 +1560,399 @@ Gleitkommadarstellung an, oft mit einem „E“ für den Exponenten:
 :::
 
 {{< buch 1.207 1.213 1.214 1.215 1.216 >}}
+
+### Umrechnen von Maßeinheiten {#sec-masseinheiten}
+
+#### Vorsilben {#sec-vorsilben}
+
+::: {.content-hidden when-format="revealjs"}
+**Einführungsbeispiel:** Ein Marathon ist $42{,}195$ km lang, ein Blatt Papier ist
+etwa $0{,}1$ mm dick. Damit man keine riesigen oder winzigen Zahlen braucht, stellt
+man vor eine Einheit eine **Vorsilbe**. Jede Vorsilbe steht für eine Zehnerpotenz:
+„Kilo“ bedeutet $10^3 = 1\,000$, ein Kilometer sind also $1\,000$ Meter.
+:::
+
+::: {.callout-important title="Merke"}
+::: {layout-ncol="2"}
+| Zehnerpotenz | Vorsilbe | Abkürzung |
+|:-:|:--|:-:|
+| $10^{12}$ | Tera | T |
+| $10^{9}$ | Giga | G |
+| $10^{6}$ | Mega | M |
+| $10^{3}$ | Kilo | k |
+| $10^{2}$ | Hekto | h |
+| $10^{1}$ | Deka | da |
+
+| Zehnerpotenz | Vorsilbe | Abkürzung |
+|:-:|:--|:-:|
+| $10^{-1}$ | Dezi | d |
+| $10^{-2}$ | Zenti | c |
+| $10^{-3}$ | Milli | m |
+| $10^{-6}$ | Mikro | µ |
+| $10^{-9}$ | Nano | n |
+| $10^{-12}$ | Piko | p |
+:::
+:::
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.content-hidden when-format="revealjs"}
+Die Vorsilben stehen vor einer **Grundeinheit**, zum Beispiel Meter (m), Gramm (g),
+Liter (L) oder Sekunde (s). Bei der Masse steht die Vorsilbe vor dem Gramm, auch
+wenn man im Alltag meist in Kilogramm rechnet: $1$ kg $= 10^3$ g. Genauso
+funktionieren die Vorsilben bei Einheiten aus der Technik, etwa Watt (W), Volt (V)
+oder Ohm ($\Omega$): $1$ kW $= 10^3$ W.
+:::
+
+::: {.callout-important title="Merke"}
+Eine Vorsilbe ersetzt man durch ihre Zehnerpotenz:
+
+$$
+1\,\text{km} = 10^3\,\text{m} \qquad 1\,\text{mg} = 10^{-3}\,\text{g} \qquad
+1\,\text{hl} = 10^2\,\text{L} \qquad 1\,\text{µs} = 10^{-6}\,\text{s}
+$$
+:::
+
+**Beispiel:**
+
+$$
+4{,}2\,\text{km} = 4{,}2 \cdot 10^3\,\text{m} = 4\,200\,\text{m} \qquad
+350\,\text{mg} = 350 \cdot 10^{-3}\,\text{g} = 0{,}35\,\text{g} \qquad
+2{,}5\,\text{hl} = 2{,}5 \cdot 10^2\,\text{L} = 250\,\text{L}
+$$
+
+{{< buch 1.233 1.234 >}}
+
+#### Umrechnen mit Zehnerpotenzen {#sec-umrechnen-zehnerpotenzen}
+
+::: {.content-hidden when-format="revealjs"}
+Soll das Ergebnis selbst eine Vorsilbe haben (zum Beispiel Zentimeter), braucht man
+die Umrechnung in die andere Richtung: Wie viele Zentimeter hat ein Meter? Aus
+$1$ cm $= 10^{-2}$ m folgt $1$ m $= 10^2$ cm. Der Exponent bekommt also das
+umgekehrte Vorzeichen.
+:::
+
+::: {.callout-important title="Merke"}
+Umrechnen in zwei Schritten:
+
+1. Die Vorsilbe der gegebenen Einheit durch ihre Zehnerpotenz ersetzen. Man erhält
+   die Grundeinheit.
+2. Die Grundeinheit in die gesuchte Einheit umrechnen. Dabei hat die Zehnerpotenz
+   das umgekehrte Vorzeichen: $1\,\text{m} = 10^2\,\text{cm}$,
+   $1\,\text{g} = 10^{-3}\,\text{kg}$.
+:::
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.content-hidden when-format="revealjs"}
+Bei $2{,}5$ km wird zuerst km durch $10^3$ m ersetzt, dann m durch $10^2$ cm:
+:::
+
+**Beispiel:**
+
+$$
+2{,}5\,\text{km} = 2{,}5 \cdot 10^3 \cdot 10^2\,\text{cm} = 2{,}5 \cdot 10^5\,\text{cm}
+= 250\,000\,\text{cm}
+$$
+
+$$
+3\,600\,\text{mg} = 3\,600 \cdot 10^{-6}\,\text{kg}
+= 3{,}6 \cdot 10^{-3}\,\text{kg} = 0{,}0036\,\text{kg}
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.callout-tip title="Tipp: Schneller mit den Exponenten"}
+Die Differenz der beiden Exponenten gibt an, um wie viele Stellen das Komma wandert.
+Von der größeren zur kleineren Einheit wandert es nach **rechts** (die Zahl wird
+größer), von der kleineren zur größeren nach **links**.
+
+km $\to$ cm: $3 - (-2) = 5$, also $5$ Stellen nach rechts:
+$2{,}5\,\text{km} = 250\,000\,\text{cm}$
+
+µm $\to$ mm: $-6 - (-3) = -3$, also $3$ Stellen nach links:
+$0{,}8\,\text{µm} = 0{,}0008\,\text{mm}$
+:::
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.content-hidden when-format="revealjs"}
+Für die Masse gibt es zwei Einheiten, die im Alltag oft vorkommen: Beim Einkaufen
+verlangt man in Österreich „$10$ Deka Wurst“, also $10$ Dekagramm. Schwere Lasten
+wie Lkw-Ladungen gibt man in Tonnen an.
+:::
+
+::: {.callout-important title="Merke"}
+$$
+1\,\text{dag} = 10^1\,\text{g} = 10\,\text{g} \qquad
+1\,\text{t} = 10^3\,\text{kg} = 10^6\,\text{g}
+$$
+:::
+
+**Beispiel:**
+
+$$
+25\,\text{dag} = 25 \cdot 10\,\text{g} = 250\,\text{g} = 0{,}25\,\text{kg} \qquad
+1{,}2\,\text{t} = 1{,}2 \cdot 10^3\,\text{kg} = 1\,200\,\text{kg}
+$$
+
+{{< buch 1.238 1.241 1.242 >}}
+
+#### Flächeneinheiten {#sec-flaecheneinheiten}
+
+::: {.content-hidden when-format="revealjs"}
+$1$ m² ist die Fläche eines Quadrats mit $1$ m Seitenlänge. Dieses Quadrat hat
+$10$ dm Seitenlänge, also passen $10 \cdot 10 = 100$ Quadrate mit $1$ dm²
+hinein. Bei Flächen wird die Einheit quadriert, deshalb muss man auch die
+Zehnerpotenz quadrieren.
+:::
+
+::: {.callout-important title="Merke"}
+Bei Flächeneinheiten die Zehnerpotenz der Vorsilbe **quadrieren**:
+
+$$
+1\,\text{cm}^2 = (10^{-2}\,\text{m})^2 = 10^{-4}\,\text{m}^2 \qquad
+1\,\text{km}^2 = (10^3\,\text{m})^2 = 10^6\,\text{m}^2
+$$
+:::
+
+**Beispiel:**
+
+$$
+35\,\text{cm}^2 = 35 \cdot 10^{-4}\,\text{m}^2 = 0{,}0035\,\text{m}^2 \qquad
+0{,}4\,\text{m}^2 = 0{,}4 \cdot (10^2\,\text{cm})^2 = 0{,}4 \cdot 10^4\,\text{cm}^2
+= 4\,000\,\text{cm}^2
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.content-hidden when-format="revealjs"}
+Grundstücke und Felder misst man in **Ar** und **Hektar**. $1$ a ist ein Quadrat
+mit $10$ m Seitenlänge, $1$ ha ein Quadrat mit $100$ m Seitenlänge.
+:::
+
+::: {.callout-important title="Merke"}
+$$
+1\,\text{a} = 10^2\,\text{m}^2 = 100\,\text{m}^2 \qquad
+1\,\text{ha} = 10^4\,\text{m}^2 = 100\,\text{a} \qquad
+1\,\text{km}^2 = 10^6\,\text{m}^2 = 100\,\text{ha}
+$$
+:::
+
+**Beispiel:**
+
+$$
+850\,\text{m}^2 = 850 \cdot 10^{-2}\,\text{a} = 8{,}5\,\text{a} \qquad
+3{,}2\,\text{ha} = 3{,}2 \cdot 10^4\,\text{m}^2 = 32\,000\,\text{m}^2
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.callout-tip title="Tipp: Umrechnungszahl 100"}
+In der Reihe mm², cm², dm², m², a, ha, km² ist jede Einheit $100$-mal so groß wie
+die vorige. Pro Stufe wandert das Komma um **zwei** Stellen.
+:::
+
+{{< buch 1.239 >}}
+
+#### Volumeneinheiten {#sec-volumeneinheiten}
+
+::: {.content-hidden when-format="revealjs"}
+Ein Würfel mit $1$ m Kantenlänge hat $10$ dm Kantenlänge, also passen
+$10 \cdot 10 \cdot 10 = 1\,000$ Würfel mit $1$ dm³ hinein. Bei Volumen wird die
+Einheit hoch drei genommen, deshalb auch die Zehnerpotenz.
+:::
+
+::: {.callout-important title="Merke"}
+Bei Volumeneinheiten die Zehnerpotenz der Vorsilbe **hoch drei** nehmen:
+
+$$
+1\,\text{cm}^3 = (10^{-2}\,\text{m})^3 = 10^{-6}\,\text{m}^3 \qquad
+1\,\text{dm}^3 = (10^{-1}\,\text{m})^3 = 10^{-3}\,\text{m}^3
+$$
+:::
+
+**Beispiel:**
+
+$$
+250\,\text{cm}^3 = 250 \cdot 10^{-6}\,\text{m}^3 = 0{,}00025\,\text{m}^3 \qquad
+0{,}6\,\text{dm}^3 = 0{,}6 \cdot (10\,\text{cm})^3 = 0{,}6 \cdot 10^3\,\text{cm}^3
+= 600\,\text{cm}^3
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.content-hidden when-format="revealjs"}
+Bei Flüssigkeiten verwendet man meist den **Liter**. Ein Liter passt genau in einen
+Würfel mit $1$ dm Kantenlänge.
+:::
+
+::: {.callout-important title="Merke"}
+$$
+1\,\text{L} = 1\,\text{dm}^3 \qquad 1\,\text{m}^3 = 10^3\,\text{dm}^3 = 10^3\,\text{L}
+$$
+:::
+
+**Beispiel:**
+
+$$
+1{,}5\,\text{m}^3 = 1{,}5 \cdot 10^3\,\text{L} = 1\,500\,\text{L} \qquad
+250\,\text{ml} = 250 \cdot 10^{-3}\,\text{L} = 0{,}25\,\text{L} = 0{,}25\,\text{dm}^3
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.callout-tip title="Tipp: Umrechnungszahl 1 000"}
+In der Reihe mm³, cm³, dm³, m³ ist jede Einheit $1\,000$-mal so groß wie die vorige.
+Pro Stufe wandert das Komma um **drei** Stellen.
+:::
+
+{{< buch 1.240 >}}
+
+#### Zeiteinheiten {#sec-zeiteinheiten}
+
+::: {.content-hidden when-format="revealjs"}
+Zeiteinheiten passen nicht zu den Zehnerpotenzen: Eine Stunde hat $60$ Minuten,
+nicht $100$. Hier rechnet man deshalb mit $60$ bzw. $24$.
+:::
+
+::: {.callout-important title="Merke"}
+$$
+1\,\text{min} = 60\,\text{s} \qquad 1\,\text{h} = 60\,\text{min} = 3\,600\,\text{s}
+\qquad 1\,\text{d} = 24\,\text{h}
+$$
+:::
+
+**Beispiel:**
+
+$$
+2{,}5\,\text{h} = 2{,}5 \cdot 60\,\text{min} = 150\,\text{min} \qquad
+450\,\text{s} = 450 : 60\,\text{min} = 7{,}5\,\text{min} \qquad
+1\,\text{s} = \frac{1}{3\,600}\,\text{h}
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.callout-tip title="Tipp: Kommazahlen bei der Zeit"}
+$1{,}5$ h sind $1$ h $30$ min, nicht $1$ h $50$ min! Die Nachkommastellen sind
+Bruchteile einer Stunde: $0{,}5\,\text{h} = 0{,}5 \cdot 60\,\text{min} = 30\,\text{min}$.
+:::
+
+#### Zusammengesetzte Einheiten {#sec-zusammengesetzte-einheiten}
+
+::: {.content-hidden when-format="revealjs"}
+Viele Größen haben eine Einheit, die aus zwei Einheiten zusammengesetzt ist: die
+Geschwindigkeit in km/h, die Durchflussmenge in L/min oder die Dichte in g/cm³.
+Diese Einheiten sind Brüche, und man kann Zähler und Nenner getrennt umrechnen.
+:::
+
+::: {.callout-important title="Merke"}
+Bei zusammengesetzten Einheiten die Einheit im **Zähler** und die Einheit im
+**Nenner** jeweils durch die gesuchte Einheit ersetzen und dann ausrechnen.
+:::
+
+**Beispiel:**
+
+$$
+72\,\frac{\text{km}}{\text{h}} = 72 \cdot \frac{10^3\,\text{m}}{3\,600\,\text{s}}
+= \frac{72\,000}{3\,600}\,\frac{\text{m}}{\text{s}} = 20\,\frac{\text{m}}{\text{s}}
+$$
+
+$$
+2{,}7\,\frac{\text{g}}{\text{cm}^3}
+= 2{,}7 \cdot \frac{10^{-3}\,\text{kg}}{10^{-6}\,\text{m}^3}
+= 2{,}7 \cdot 10^3\,\frac{\text{kg}}{\text{m}^3} = 2\,700\,\frac{\text{kg}}{\text{m}^3}
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+::: {.content-hidden when-format="revealjs"}
+Steht eine Zeiteinheit im Nenner, ersetzt man sie durch einen Bruch. Fließen in
+einer Minute $12$ Liter, fließen in einer Stunde $60$-mal so viel:
+:::
+
+**Beispiel:**
+
+$$
+12\,\frac{\text{L}}{\text{min}} = 12 \cdot \frac{\text{L}}{\frac{1}{60}\,\text{h}}
+= 12 \cdot 60\,\frac{\text{L}}{\text{h}} = 720\,\frac{\text{L}}{\text{h}}
+$$
+
+::: {.callout-tip title="Tipp: km/h und m/s"}
+Weil $1\,\frac{\text{m}}{\text{s}} = \frac{10^{-3}\,\text{km}}{\frac{1}{3\,600}\,\text{h}}
+= 3{,}6\,\frac{\text{km}}{\text{h}}$ ist, gilt:
+
+- $\frac{\text{m}}{\text{s}} \to \frac{\text{km}}{\text{h}}$: mal $3{,}6$
+- $\frac{\text{km}}{\text{h}} \to \frac{\text{m}}{\text{s}}$: durch $3{,}6$
+:::
+
+{{< buch 1.245 1.246 >}}
+
+#### Rechnen mit Einheiten {#sec-rechnen-mit-einheiten}
+
+::: {.content-hidden when-format="revealjs"}
+Kilometer und Meter kann man nicht einfach zusammenzählen, genauso wenig wie Äpfel
+und Birnen. Beim Multiplizieren und Dividieren verhalten sich Einheiten wie
+Variablen: $\text{m} \cdot \text{m} = \text{m}^2$, so wie $a \cdot a = a^2$.
+:::
+
+::: {.callout-important title="Merke"}
+- **Addieren und Subtrahieren:** zuerst alle Größen in dieselbe Einheit umrechnen.
+- **Multiplizieren und Dividieren:** zuerst gleichartige Einheiten in dieselbe
+  Einheit umrechnen, dann die Einheiten wie Variablen mitrechnen und kürzen:
+  $\text{m} \cdot \text{m} = \text{m}^2$,
+  $\frac{\text{m}^3}{\text{m}} = \text{m}^2$.
+:::
+
+**Beispiel:**
+
+$$
+2{,}4\,\text{km} - 650\,\text{m} = 2\,400\,\text{m} - 650\,\text{m} = 1\,750\,\text{m}
+$$
+
+$$
+0{,}6\,\text{t} + 450\,\text{kg} = 600\,\text{kg} + 450\,\text{kg} = 1{,}05 \cdot 10^3\,\text{kg}
+$$
+
+::: {.content-visible when-format="revealjs"}
+* * *
+:::
+
+**Beispiel:**
+
+$$
+\frac{(3\,\text{cm})^2 \cdot 0{,}2\,\text{m}}{4\,\text{dm}}
+= \frac{(3 \cdot 10^{-2}\,\text{m})^2 \cdot 2 \cdot 10^{-1}\,\text{m}}{4 \cdot 10^{-1}\,\text{m}}
+$$
+
+$$
+= \frac{9 \cdot 10^{-4}\,\text{m}^2 \cdot 2 \cdot 10^{-1}\,\text{m}}{4 \cdot 10^{-1}\,\text{m}}
+= 4{,}5 \cdot 10^{-4}\,\text{m}^2 = 0{,}00045\,\text{m}^2
+$$
+
+::: {.content-hidden when-format="revealjs"}
+Ein $\text{m}$ im Zähler kürzt sich mit dem $\text{m}$ im Nenner, übrig bleibt
+$\text{m}^2$. Das Ergebnis ist also eine Fläche.
+:::
+
+{{< buch 1.247 1.248 >}}
